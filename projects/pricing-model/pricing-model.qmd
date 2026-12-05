@@ -1,0 +1,37 @@
+---
+title: "Airbnb Pricing Prediction Model"
+description: "A machine learning pipeline that predicts Airbnb listing prices comparing six regression approaches."
+categories: [R, Modeling, Machine Learning]
+image: airbnb.png
+---
+
+[View on GitHub](https://github.com/evanheff/Airbnb-Pricing-Prediction-Model){.btn .btn-primary}
+
+*Course project for STAT 1361 (Statistical Learning and Data Science), University of Pittsburgh*
+
+## Background
+
+Nightly listing prices are hard to predict because a small number of luxury or unusual listings pull the distribution far to the right. This project builds and compares a set of regression models under one cross-validation framework to find the most accurate way to price a listing from its characteristics.
+
+## Research Question
+
+Which modeling approach most accurately predicts Airbnb nightly price from listing-level features, and how much do flexible machine learning methods improve on a linear baseline?
+
+## Data and Methods
+
+- **Data:** Airbnb listings in the Minneapolis–St. Paul market, with 16 predictors and no missing values
+- **Outcome:** Nightly price, modeled on the log scale because of heavy right skew (skewness of about 9, maximum near \$5,556)
+- **Feature engineering:** Log-transformed host listing counts, capped minimum nights at 30 to handle the long-stay spike, built a size interaction term to address collinearity among bedrooms, bathrooms, and capacity, and aligned dummy encoding across train and test sets
+- **Models compared:** OLS, Lasso, Ridge, Elastic Net, regression tree, bagging, random forest, and gradient boosting
+- **Validation:** 10-fold cross-validation using caret and glmnet
+- **Software:** R, R Markdown, caret, glmnet, tidyverse
+
+## Key Findings
+
+- Random forest performed best, with a cross-validated RMSE of 0.379 compared with 0.443 for the OLS baseline, roughly a 15% reduction in error.
+- Regularized linear models (Lasso, Ridge, Elastic Net) barely improved on OLS, which suggests the gains came from capturing non-linear relationships rather than from shrinkage.
+- A single regression tree (0.426) outperformed every linear model, but ensembling trees improved accuracy considerably further.
+
+## Skills Demonstrated
+
+Exploratory data analysis, feature engineering, regularized regression, tree-based ensembles, cross-validated model comparison, reproducible analysis in R Markdown

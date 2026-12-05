@@ -1,0 +1,29 @@
+---
+title: "About Me"
+image: headshot3.png
+about:
+    template: jolla
+    image-width: 15em
+    image-shape: round
+---
+
+::: {style="text-align: justify; max-width: 750px; margin: 0 auto;"}
+
+I am a Master of Science in Epidemiology student at the University of Pittsburgh with an expected graduation date of May 2027 with experience on both the clinical and payer sides of health. I completed my Bachelor of Science in Public Health at Pitt, summa cum laude, with a minor in Applied Statistics and certificate in Global Health.
+
+As a Research Technician and Assistant in the Microbial Genomics Epidemiology Laboratory, I work on whole genome sequencing-based surveillance of healthcare-associated infections, combining genomic and electronic health record data to detect transmission patterns. My thesis builds on this work, using matched case-control and predictive modeling methods to study patient-level risk factors for HAIs.
+
+As a Clinical and Population Health Intern at Highmark Health, I worked on optimizing prioritization logic for an advanced illness cohort, combining clinical, financial, socioeconomic, and behavioral data to predict avoidable health events and spending. Additionally, I consult on a life expectancy calculator and assist in co-authorship for alternative methods of life expectancy calculation in a life care planning context. Furthermore, I am currently co-authoring a manuscript analyzing how vaccination rate and population density are predictors of the ongoing measles outbreak in Pennsylvania.
+
+I am interested in using data to identify who is at risk and where interventions will have the most impact. I am looking for roles in population health analytics, public health surveillance, infectious disease epidemiology, genomic epidemiology, or hospital epidemiology, and I plan to pursue a Doctor of Public Health in the future. I would be glad to connect with researchers and professionals in these areas.
+
+:::
+
+::: {style="text-align: center;"}
+
+[LinkedIn](https://www.linkedin.com/in/evan-heffelfinger/){.btn .btn-primary}
+[GitHub](https://github.com/evanheff){.btn .btn-primary}
+[ResearchGate](https://www.researchgate.net/profile/Evan-Heffelfinger){.btn .btn-primary}
+[Email](mailto:evanheff@icloud.com){.btn .btn-primary}
+
+:::

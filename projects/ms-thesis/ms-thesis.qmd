@@ -1,0 +1,37 @@
+---
+title: "Identifying Patient-Level Risk Factors for HAI Using Clinical and Predictive Modeling"
+description: "My in-progress master's thesis performing a matched case-control analysis to determine which factors are associated with increased HAI risk."
+categories: [R, SAS, Epidemiology, Biostatistics, Modeling, Machine Learning, Infection Prevention]
+image: ridgeline_by_org.png
+---
+
+**Thesis advisor:** [Alexander Sundermann, DrPH](https://www.publichealth.pitt.edu/directory/alexander-sundermann), Assistant Professor, Department of Epidemiology
+
+## Background
+
+Healthcare-associated infections (HAIs) are a leading cause of preventable harm in hospitalized patients. By identifying factors that are associated with increased risk of contracting an HAI, infection prevention teams can better target their interventions to patients that are most at risk.
+
+## Research Question
+
+"Which patient-level clinical factors are associated with increased odds of HAIs among hospitalized patients?"
+
+## Data and Methods
+
+- **Study design:** Matched case-control analysis
+- **Setting and data source:** UPMC Presbyterian Hospital, November 2021-October 2023, EHR and genomic data
+- **Cases and controls:** A case is defined as an HAI that is a part of an EDS-HAT-confirmed transmission cluster, cases are patients in the same facility at without an infection matched on age, length of stay, and Charlson Comorbidity Index
+- **Exposures and covariates:** Antibiotic usage, ICU admission, CCI, comorbidities, surgical procedures, demographics, extrinsic factors, medications
+- **Statistical analysis:** Elastic Net Penalized Conditional Logistic Regression, CLogitTree, CLogitForest, CLogitBoost
+- **Software:** R, SAS
+
+## Key Findings
+
+This thesis is currently in the analysis phase and this page will be updated with relevant findings.
+
+## Skills Demonstrated
+
+Matched study design, conditional logistic regression, predictive modeling, working with large clinical datasets, reproducible analysis in R and SAS
+
+## Acknowledgments
+
+This work was conducted in collaboration with the Microbial Genomic Epidemiology Laboratory at the University of Pittsburgh.

@@ -1,0 +1,38 @@
+---
+title: "Care Management Prioritization Model"
+description: "Hurdle model built during a Highmark Health internship to prioritize members for an advanced illness care management program."
+categories: [R, Biostatistics, Predictive Modeling, Population Health]
+image: highmark.png
+---
+
+*Clinical and Population Health Graduate Intern, Highmark Health*
+
+## Background
+
+Care management teams can only reach a limited number of members, so choosing who to prioritize determines how much avoidable illness and spending a program can prevent. This project focused on improving that prioritization for an advanced illness cohort.
+
+## Goal
+
+Improve how members are selected for an advanced illness care management program by predicting who is most likely to have avoidable health events and spending.
+
+## Methods
+
+- **Approach:** A hurdle model that separates the likelihood of any avoidable event from its expected magnitude
+- **Data:** Clinical, financial, socioeconomic, and behavioral data, described here at a general level
+- **Outcomes:** Avoidable health events and spending
+- **Software:** R
+
+## Impact
+
+- Increased program ROI by ~15% and established an optimization framework for similar programs
+- Advised clinical and financial stakeholders on strategies to prevent avoidable events and spending
+- The model has been put into production by Highmark Health
+
+## Presentations
+
+- *Using Predictive Analytics to Prioritize Population Health Interventions for Avoidable Healthcare Utilization*, Center for Public Health Practice Student Poster Showcase (second place)
+- *Optimizing Member Prioritization in an Advanced Multichronic Care Program*, Epidemiology in Action! Seminar
+
+## Skills Demonstrated
+
+Hurdle models, risk stratification, claims and clinical data integration, stakeholder communication, translating models into operational decisions

@@ -1,0 +1,110 @@
+---
+title: "Curriculum Vitae"
+page-layout: article
+toc: true
+toc-depth: 2
+toc-title: "On this page"
+format:
+    html:
+      grid:
+        body-width: 1100px
+        margin-width: 250px
+---
+
+## Education
+
+**University of Pittsburgh**, Pittsburgh, PA\
+*Master of Science in Epidemiology* | Expected May 2027
+
+**University of Pittsburgh**, Pittsburgh, PA\
+*Bachelor of Science in Public Health, summa cum laude* | May 2026\
+Minor in Applied Statistics; Certificate in Global Health
+
+## Experience
+
+**Research Technician**, Microbial Genomic Epidemiology Laboratory | January 2025 – Present
+
+- Conduct surveillance for healthcare-associated infection transmission at UPMC using the Enhanced Detection System for Healthcare-Associated Transmission
+- Analyze isolates across three care facilities to identify possible transmission clusters and support infection prevention investigations
+- Manage and analyze data from ~10,000 viral and bacterial samples
+- Apply matched case-control and predictive modeling methods in R and SAS to study patient-level HAI risk factors, forming the basis of my master's thesis
+
+**Statistical Consultant, Life Expectancy**, Kaplan Life Care Planning | October 2026 – Present
+
+- Validated a Gompertz-based life expectancy calculator against SSA and CDC reference tables, assessing accuracy, calibration, and edge cases
+- Contribute to co-authored manuscripts on alternative methods of life expectancy calculation in life care planning
+
+**Clinical and Population Health Graduate Intern**, Highmark Health | May 2026 – August 2026
+
+- Built a hurdle model integrating clinical, financial, socioeconomic, and behavioral data to prioritize members for an advanced illness care management program, improving projected program ROI by ~15% and establishing an optimization framework for similar programs
+- Advised clinical and financial stakeholders on strategies to prevent avoidable events and spending
+- Model deployed in production by Highmark Health
+
+**Student Volunteer**, Pitt Vaccination and Health Connection Hub | October 2023 – December 2024
+
+- Supported vaccination and health education for the greater Pitt and Pittsburgh community
+- Aided in patient intake, education, billing, logistics, and travel consultations
+
+## Technical Skills
+
+**Programming and Tools:** R, SAS, SQL, Python, Stata, Tableau, Power BI, ArcGIS, Quarto, RedCAP, Microsoft Office Suite
+
+**Methods** Regression, predictive modeling, risk stratification, longitudinal analysis, survival tables, machine learning, causal inference, cluster analysis, game theory
+
+**Domains** Population health analytics, survival analysis, claims analysis, epidemiologic surveillance, infectious disease modeling and forecasting, clinical trials, healthcare economics, healthcare finance, scientific communication, grant writing, sports analytics
+
+## Honors and Awards
+
+**2026 Center for Public Health Practice Student Poster Showcase: Second Place**\
+Center for Public Health Practice | October 2026
+
+**Evelyn H. Wei Scholarship Award in Epidemiology**\
+University of Pittsburgh School of Public Health | August 2026
+
+**Joseph Marcinek Memorial Leadership and Service Award**\
+University of Pittsburgh | May 2026
+
+## Leadership
+
+**Student Government Association of the Pitt School of Public Health**\
+Business Manager | August 2026 - Present
+
+**University of Pittsburgh Varsity Marching Band**\
+Trumpet Squad Leader | May 2024 - May 2026\
+Herald Trumpet | 2024, 2025
+
+**National Society of Collegiate Scholars**\
+President | May 2025 - May 2026\
+Executive Vice President | May 2024 - May 2025
+
+**Kappa Kappa Psi National Honorary Band Fraternity, Alpha Omega Chapter**\
+Fundraising Chair | June 2024 - June 2025
+
+## Presentations
+
+**Using Predictive Analytics to Prioritize Population Health Interventions for Avoidable Healthcare Utilization**, Center for Public Health Practice Showcase
+
+**Optimizing Member Prioritization in an Advanced Multichronic Care Program**, Epidemiology in Action! Seminar
+
+## Publications
+
+**Heffelfinger, Evan**, Vaccination Rate and Population Density as Predictors of the 2026 Pennsylvania Measles Outbreak: A County-Level Analysis (September 19, 2026). Available at SSRN: http://dx.doi.org/10.2139/ssrn.7553164
+
+Lora Lee Pless, Marissa Pacey Griffith, Kady D. Waggle, Hunter Coyle, Alison Spratt, Alonzo B. Beatty, Monika Johnson, **Evan Michael Heffelfinger**, Helen Eleni Aslanidou D'Agostino, Michael Susick, Gabriella Alicea, G.K. Balasubramani, Richard K. Zimmerman, Mary Patricia Nowalk, John Williams, Lee H. Harrison, In silico conservation and HLA-binding profiles of HMPV F and G protein epitopes: implications for universal vaccine development, Vaccine, Volume 95, 2027, 129282, ISSN 0264-410X, https://doi.org/10.1016/j.vaccine.2026.129282.
+
+Viswa Karthic, Alexandria Chiaberta, **Evan Heffelfinger**, Beth Hoffman, Hailey Horton, Aiden Malone, Henry McElligott, Jennifer McCartney, Ella Vonczoernig, Sadie Schrader, Ankur A Doshi, Leonard Weiss, David Salcido. Barriers to Emergency Medical Services Led Community Cardiopulmonary Resuscitation Education in Allegheny County, Circulation, Volume 154, 2026. https://doi.org/10.1161/circ.154.suppl_1.P1051
+
+## Professional Memberships
+
+Council of State and Territorial Epidemiologists
+
+## Certifications
+
+FEMA ICS-100\
+Responsible Conduct of Research\
+Privacy and Information Security\
+Bloodborne Pathogens for Lab Workers\
+Chemical Hygiene for Lab Workers\
+Injectible Technique Certification
+
+

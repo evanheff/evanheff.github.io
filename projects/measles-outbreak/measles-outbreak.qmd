@@ -1,0 +1,37 @@
+---
+title: "Pennsylvania Measles Outbreak Analysis"
+description: "Longitudinal study evaluating vaccination rate and population density as predictors measles spread in the 2026 Pennsylvania Measles outbreak."
+categories: [R, Epidemiology, Biostatistics, Modeling]
+image: measles-project.png
+---
+
+[View Preprint](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7553164){.btn .btn-primary} [View on GitHub](https://github.com/evanheff/PA-Measles-Outbreak){.btn .btn-primary}
+
+## Background
+
+Pennsylvania's 2026 measles outbreak began largely in Lancaster County, home to a large Plain (Amish and Mennonite) community. As the outbreak has spread, a second geographic cluster has appeared in the central part of the state.
+
+A common intuition is that lower-density, more rural areas should see less disease spread than urban areas. This project tests that intuition directly against an alternative hypothesis: that vaccination rate, and specifically the social clustering of under-vaccination within insular communities, better explains measles transmission regardless of population density.
+
+## Research Question
+
+Are vaccination rate and population density associated with measles spread across Pennsylvania in 2026, and does vaccination rate explain transmission better than density?
+
+## Data and Methods
+
+- **Outcome:** Measles case counts per county
+- **Predictors:** Vaccination rate (Kindergarten MMR coverage, PADOH) and population density
+- **Analytic approach:** Negative binomial regression, Moran's I
+- **Software:** R
+
+## Key Findings
+
+This study has found that vaccination rate is a stable negative predictor of case counts throughout the study period. Population density shows no meaningful raw correlation with case counts but becomes significantly negative once vaccination rate is held constant. Moran's I currently demonstrates two significant geographic clusters, centered around Lancaster and Mifflin Counties, both areas with significant under-vaccination.
+
+## Publication Status
+
+I am coauthoring a manuscript on this work with Dr. Stephen Strotmeyer, an epidemiologist at the Allegheny County Health Department.
+
+## Skills Demonstrated
+
+Outbreak data analysis, vaccination coverage modeling, spatial epidemiology, reproducible analysis in R, preprint publication

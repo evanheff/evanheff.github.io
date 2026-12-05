@@ -1,0 +1,34 @@
+---
+title: "NCAA Men's Basketball Bracket Prediction"
+description: "Monte Carlo simulation of the 2026 NCAA tournament using team efficiency ratings and logistic win probabilities. The bracket finished in the 99th percentile nationally."
+categories: [R, Simulation, Sports Analytics, Probability, Game Theory]
+image: ncaambb.png
+---
+
+[View on GitHub](https://github.com/evanheff/NCAA-MBB-Bracket-Prediction){.btn .btn-primary}
+
+## Background
+
+Filling out a bracket means making dozens of linked predictions, and one early upset can change every game after it. Rather than picking each game by gut feel, this project treats the tournament as a probabilistic system and simulates it many times.
+
+## Research Question
+
+Can a simple model based on team efficiency ratings produce well-calibrated advancement odds for every team across the full 64-team bracket?
+
+## Data and Methods
+
+- **Team strength:** Adjusted efficiency margin (AdjEM = adjusted offense − adjusted defense) for all 64 teams
+- **Win probability:** A logistic function of the efficiency-margin gap between two teams, with a scaling parameter of 10 consistent with published KenPom-based models
+- **Simulation:** 100,000 Monte Carlo simulations of the full bracket, advancing winners round by round from the Round of 64 to the title
+- **Output:** Game-by-game win probabilities and each team's odds of reaching every round
+- **Software:** R, R Markdown, tidyverse, knitr, kableExtra
+
+## Key Findings
+
+The bracket built from this model finished in the 99th percentile nationally in ESPN Tournament Challenge
+
+The model is rating-driven and does not account for injuries, matchup-specific dynamics, or in-tournament news, and the scaling parameter is the main lever for calibration.
+
+## Skills Demonstrated
+
+Probability modeling, Monte Carlo simulation, logistic modeling, sports analytics, reproducible reporting in R Markdown

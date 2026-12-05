@@ -1,0 +1,35 @@
+---
+title: "MLB OPS Prediction Model"
+description: "Forecasting model testing whether Statcast expected stats predict a hitter's future performance better than his actual results."
+categories: [R, Regression, Forecasting, Sports Analytics]
+image: ops.png
+---
+
+[View on GitHub](https://github.com/evanheff/MLB-OPS-model){.btn .btn-primary}
+
+## Background
+
+OPS is built from on-base and slugging rates, so predicting a season's OPS from its own components is circular. This project treats it as a true forecasting problem: every feature comes from prior seasons, and the model is judged on seasons it never saw.
+
+## Research Question
+
+Do Statcast "expected" stats (xwOBA, which reflect how hard and at what angle a hitter makes contact) forecast next-season OPS better than what the hitter actually produced?
+
+## Data and Methods
+
+- **Data:** Lahman Baseball Database (traditional stats, age, park factors), Baseball Savant (Statcast expected stats), and the Chadwick Bureau register to link player IDs, which matched 100% of qualified hitters
+- **Design:** A layered OLS regression built up one set of predictors at a time, with all features lagged to prior seasons only
+- **Validation:** Tested on held-out seasons (2023–2025) against the Marcel projection system and a "repeat last year" baseline; the shortened 2020 season was excluded
+- **Broader exploration:** Regularization, tree-based models, and SHAP interpretability on the full historical dataset
+- **Software:** R, dplyr, ggplot2, glmnet, xgboost, baseballr
+
+## Key Findings
+
+- Prior-year xwOBA correlated more strongly with next-season OPS (0.466) than prior-year actual OPS did (0.423).
+- On held-out seasons, the model reached an RMSE of 0.080 and R² of 0.24, outperforming Marcel (0.087 and 0.11). The "repeat last year" baseline had a negative R².
+- Adding xwOBA to traditional features raised adjusted R² from 0.255 to 0.264, a small but repeatable gain.
+- Single-season forecasts have a low ceiling, so the model deliberately regresses extreme performances toward the mean and will not predict breakouts.
+
+## Skills Demonstrated
+
+Forecasting, regression modeling, feature engineering without data leakage, benchmark comparison, data integration across sources, reproducible reporting in R

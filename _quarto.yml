@@ -1,0 +1,24 @@
+project:
+  type: website
+
+website:
+  title: "Evan Heffelfinger"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: cv.qmd
+        text: CV
+      - href: projects.qmd
+        text: Projects
+
+format:
+  html:
+    theme:
+      - lux
+      - brand
+    css: styles.css
+    toc: true
+
+editor: visual
+

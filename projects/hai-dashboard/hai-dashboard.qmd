@@ -1,0 +1,38 @@
+---
+title: "HAI Surveillance Dashboard"
+description: "Interactive Tableau dashboard of CMS Healthcare-Associated Infections data, with drill-down from national to state and hospital level."
+categories: [R, Tableau, Surveillance, Infection Prevention, Data Visualization]
+image: dashboard.png
+---
+
+[View Dashboard](https://public.tableau.com/YOUR-LINK){.btn .btn-primary}
+[View on GitHub](https://github.com/evanheff/HAI-Dashboard){.btn .btn-primary}
+
+## Background
+
+Hospitals nationwide report healthcare-associated infection data to CMS, but the public datasets are large and hard to explore. This dashboard makes them easier to navigate for anyone comparing infection performance across states and facilities.
+
+## Goal
+
+Build a public, interactive view of national HAI data that lets users move from a national picture to individual states and hospitals while showing statistical uncertainty rather than just point estimates.
+
+## Data and Methods
+
+- **Data:** CMS Healthcare-Associated Infections public data
+- **Data preparation:** Cleaned and restructured the data in R
+- **Statistics:** Poisson-based confidence intervals to account for the small event counts common at individual hospitals
+- **Visualization:** Tableau Public, with drill-down from national to state to hospital
+- **Software:** R, Tableau
+
+## Key Features
+
+- Basline-level rates are defined with Standardized Infection Ratio
+- Prominent patterns appear across infection type rather than geography
+- Most states, counties, and hospitals perform better than expected for CLABSI, CAUTI, and MRSA
+- Many jurisdictions perform below the expected baseline for SSIs
+
+## Skills Demonstrated
+
+Public health surveillance data, data cleaning in R, confidence interval estimation, interactive dashboard design, communicating uncertainty to non-technical audiences
+
+

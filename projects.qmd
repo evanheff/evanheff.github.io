@@ -1,0 +1,18 @@
+---
+title: "Projects"
+listing:
+  contents:
+    - projects/ms-thesis/ms-thesis.qmd
+    - projects/measles-outbreak/measles-outbreak.qmd
+    - projects/highmark/highmark.qmd
+    - projects/hai-dashboard/hai-dashboard.qmd
+    - projects/pricing-model/pricing-model.qmd
+    - projects/march-madness-bracket/ncaambb.qmd
+    - projects/mlb-ops-model/ops-model.qmd
+  sort: false
+  type: grid
+  grid-columns: 2
+  image-height: 200px
+  fields: [image, title, description, categories]
+page-layout: full
+---
