@@ -1,0 +1,408 @@
+[
+  {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "University of Pittsburgh, Pittsburgh, PA\nMaster of Science in Epidemiology | Expected May 2027\nUniversity of Pittsburgh, Pittsburgh, PA\nBachelor of Science in Public Health, summa cum laude | May 2026\nMinor in Applied Statistics; Certificate in Global Health"
+  },
+  {
+    "objectID": "cv.html#education",
+    "href": "cv.html#education",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "University of Pittsburgh, Pittsburgh, PA\nMaster of Science in Epidemiology | Expected May 2027\nUniversity of Pittsburgh, Pittsburgh, PA\nBachelor of Science in Public Health, summa cum laude | May 2026\nMinor in Applied Statistics; Certificate in Global Health"
+  },
+  {
+    "objectID": "cv.html#experience",
+    "href": "cv.html#experience",
+    "title": "Curriculum Vitae",
+    "section": "Experience",
+    "text": "Experience\nResearch Technician, Microbial Genomic Epidemiology Laboratory | January 2025 – Present\n\nConduct surveillance for healthcare-associated infection transmission at UPMC using the Enhanced Detection System for Healthcare-Associated Transmission\nAnalyze isolates across three care facilities to identify possible transmission clusters and support infection prevention investigations\nManage and analyze data from ~10,000 viral and bacterial samples\nApply matched case-control and predictive modeling methods in R and SAS to study patient-level HAI risk factors, forming the basis of my master’s thesis\n\nStatistical Consultant, Life Expectancy, Kaplan Life Care Planning | October 2026 – Present\n\nValidated a Gompertz-based life expectancy calculator against SSA and CDC reference tables, assessing accuracy, calibration, and edge cases\nContribute to co-authored manuscripts on alternative methods of life expectancy calculation in life care planning\n\nClinical and Population Health Graduate Intern, Highmark Health | May 2026 – August 2026\n\nBuilt a hurdle model integrating clinical, financial, socioeconomic, and behavioral data to prioritize members for an advanced illness care management program, improving projected program ROI by ~15% and establishing an optimization framework for similar programs\nAdvised clinical and financial stakeholders on strategies to prevent avoidable events and spending\nModel deployed in production by Highmark Health\n\nStudent Volunteer, Pitt Vaccination and Health Connection Hub | October 2023 – December 2024\n\nSupported vaccination and health education for the greater Pitt and Pittsburgh community\nAided in patient intake, education, billing, logistics, and travel consultations"
+  },
+  {
+    "objectID": "cv.html#technical-skills",
+    "href": "cv.html#technical-skills",
+    "title": "Curriculum Vitae",
+    "section": "Technical Skills",
+    "text": "Technical Skills\nProgramming and Tools: R, SAS, SQL, Python, Stata, Tableau, Power BI, ArcGIS, Quarto, RedCAP, Microsoft Office Suite\nMethods Regression, predictive modeling, risk stratification, longitudinal analysis, survival tables, machine learning, causal inference, cluster analysis, game theory\nDomains Population health analytics, survival analysis, claims analysis, epidemiologic surveillance, infectious disease modeling and forecasting, clinical trials, healthcare economics, healthcare finance, scientific communication, grant writing, sports analytics"
+  },
+  {
+    "objectID": "cv.html#honors-and-awards",
+    "href": "cv.html#honors-and-awards",
+    "title": "Curriculum Vitae",
+    "section": "Honors and Awards",
+    "text": "Honors and Awards\n2026 Center for Public Health Practice Student Poster Showcase: Second Place\nCenter for Public Health Practice | October 2026\nEvelyn H. Wei Scholarship Award in Epidemiology\nUniversity of Pittsburgh School of Public Health | August 2026\nJoseph Marcinek Memorial Leadership and Service Award\nUniversity of Pittsburgh | May 2026"
+  },
+  {
+    "objectID": "cv.html#leadership",
+    "href": "cv.html#leadership",
+    "title": "Curriculum Vitae",
+    "section": "Leadership",
+    "text": "Leadership\nStudent Government Association of the Pitt School of Public Health\nBusiness Manager | August 2026 - Present\nUniversity of Pittsburgh Varsity Marching Band\nTrumpet Squad Leader | May 2024 - May 2026\nHerald Trumpet | 2024, 2025\nNational Society of Collegiate Scholars\nPresident | May 2025 - May 2026\nExecutive Vice President | May 2024 - May 2025\nKappa Kappa Psi National Honorary Band Fraternity, Alpha Omega Chapter\nFundraising Chair | June 2024 - June 2025"
+  },
+  {
+    "objectID": "cv.html#presentations",
+    "href": "cv.html#presentations",
+    "title": "Curriculum Vitae",
+    "section": "Presentations",
+    "text": "Presentations\nUsing Predictive Analytics to Prioritize Population Health Interventions for Avoidable Healthcare Utilization, Center for Public Health Practice Showcase\nOptimizing Member Prioritization in an Advanced Multichronic Care Program, Epidemiology in Action! Seminar"
+  },
+  {
+    "objectID": "cv.html#publications",
+    "href": "cv.html#publications",
+    "title": "Curriculum Vitae",
+    "section": "Publications",
+    "text": "Publications\nHeffelfinger, Evan, Vaccination Rate and Population Density as Predictors of the 2026 Pennsylvania Measles Outbreak: A County-Level Analysis (September 19, 2026). Available at SSRN: http://dx.doi.org/10.2139/ssrn.7553164\nLora Lee Pless, Marissa Pacey Griffith, Kady D. Waggle, Hunter Coyle, Alison Spratt, Alonzo B. Beatty, Monika Johnson, Evan Michael Heffelfinger, Helen Eleni Aslanidou D’Agostino, Michael Susick, Gabriella Alicea, G.K. Balasubramani, Richard K. Zimmerman, Mary Patricia Nowalk, John Williams, Lee H. Harrison, In silico conservation and HLA-binding profiles of HMPV F and G protein epitopes: implications for universal vaccine development, Vaccine, Volume 95, 2027, 129282, ISSN 0264-410X, https://doi.org/10.1016/j.vaccine.2026.129282.\nViswa Karthic, Alexandria Chiaberta, Evan Heffelfinger, Beth Hoffman, Hailey Horton, Aiden Malone, Henry McElligott, Jennifer McCartney, Ella Vonczoernig, Sadie Schrader, Ankur A Doshi, Leonard Weiss, David Salcido. Barriers to Emergency Medical Services Led Community Cardiopulmonary Resuscitation Education in Allegheny County, Circulation, Volume 154, 2026. https://doi.org/10.1161/circ.154.suppl_1.P1051"
+  },
+  {
+    "objectID": "cv.html#professional-memberships",
+    "href": "cv.html#professional-memberships",
+    "title": "Curriculum Vitae",
+    "section": "Professional Memberships",
+    "text": "Professional Memberships\nCouncil of State and Territorial Epidemiologists"
+  },
+  {
+    "objectID": "cv.html#certifications",
+    "href": "cv.html#certifications",
+    "title": "Curriculum Vitae",
+    "section": "Certifications",
+    "text": "Certifications\nFEMA ICS-100\nResponsible Conduct of Research\nPrivacy and Information Security\nBloodborne Pathogens for Lab Workers\nChemical Hygiene for Lab Workers\nInjectible Technique Certification"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "About Me",
+    "section": "",
+    "text": "I am a Master of Science in Epidemiology student at the University of Pittsburgh with an expected graduation date of May 2027 with experience on both the clinical and payer sides of health. I completed my Bachelor of Science in Public Health at Pitt, summa cum laude, with a minor in Applied Statistics and certificate in Global Health.\nAs a Research Technician and Assistant in the Microbial Genomics Epidemiology Laboratory, I work on whole genome sequencing-based surveillance of healthcare-associated infections, combining genomic and electronic health record data to detect transmission patterns. My thesis builds on this work, using matched case-control and predictive modeling methods to study patient-level risk factors for HAIs.\nAs a Clinical and Population Health Intern at Highmark Health, I worked on optimizing prioritization logic for an advanced illness cohort, combining clinical, financial, socioeconomic, and behavioral data to predict avoidable health events and spending. Additionally, I consult on a life expectancy calculator and assist in co-authorship for alternative methods of life expectancy calculation in a life care planning context. Furthermore, I am currently co-authoring a manuscript analyzing how vaccination rate and population density are predictors of the ongoing measles outbreak in Pennsylvania.\nI am interested in using data to identify who is at risk and where interventions will have the most impact. I am looking for roles in population health analytics, public health surveillance, infectious disease epidemiology, genomic epidemiology, or hospital epidemiology, and I plan to pursue a Doctor of Public Health in the future. I would be glad to connect with researchers and professionals in these areas.\n\n\nLinkedIn GitHub ResearchGate Email"
+  },
+  {
+    "objectID": "projects/highmark/highmark.html",
+    "href": "projects/highmark/highmark.html",
+    "title": "Care Management Prioritization Model",
+    "section": "",
+    "text": "Clinical and Population Health Graduate Intern, Highmark Health"
+  },
+  {
+    "objectID": "projects/highmark/highmark.html#background",
+    "href": "projects/highmark/highmark.html#background",
+    "title": "Care Management Prioritization Model",
+    "section": "Background",
+    "text": "Background\nCare management teams can only reach a limited number of members, so choosing who to prioritize determines how much avoidable illness and spending a program can prevent. This project focused on improving that prioritization for an advanced illness cohort."
+  },
+  {
+    "objectID": "projects/highmark/highmark.html#goal",
+    "href": "projects/highmark/highmark.html#goal",
+    "title": "Care Management Prioritization Model",
+    "section": "Goal",
+    "text": "Goal\nImprove how members are selected for an advanced illness care management program by predicting who is most likely to have avoidable health events and spending."
+  },
+  {
+    "objectID": "projects/highmark/highmark.html#methods",
+    "href": "projects/highmark/highmark.html#methods",
+    "title": "Care Management Prioritization Model",
+    "section": "Methods",
+    "text": "Methods\n\nApproach: A hurdle model that separates the likelihood of any avoidable event from its expected magnitude\nData: Clinical, financial, socioeconomic, and behavioral data, described here at a general level\nOutcomes: Avoidable health events and spending\nSoftware: R"
+  },
+  {
+    "objectID": "projects/highmark/highmark.html#impact",
+    "href": "projects/highmark/highmark.html#impact",
+    "title": "Care Management Prioritization Model",
+    "section": "Impact",
+    "text": "Impact\n\nIncreased program ROI by ~15% and established an optimization framework for similar programs\nAdvised clinical and financial stakeholders on strategies to prevent avoidable events and spending\nThe model has been put into production by Highmark Health"
+  },
+  {
+    "objectID": "projects/highmark/highmark.html#presentations",
+    "href": "projects/highmark/highmark.html#presentations",
+    "title": "Care Management Prioritization Model",
+    "section": "Presentations",
+    "text": "Presentations\n\nUsing Predictive Analytics to Prioritize Population Health Interventions for Avoidable Healthcare Utilization, Center for Public Health Practice Student Poster Showcase (second place)\nOptimizing Member Prioritization in an Advanced Multichronic Care Program, Epidemiology in Action! Seminar"
+  },
+  {
+    "objectID": "projects/highmark/highmark.html#skills-demonstrated",
+    "href": "projects/highmark/highmark.html#skills-demonstrated",
+    "title": "Care Management Prioritization Model",
+    "section": "Skills Demonstrated",
+    "text": "Skills Demonstrated\nHurdle models, risk stratification, claims and clinical data integration, stakeholder communication, translating models into operational decisions"
+  },
+  {
+    "objectID": "projects/hai-dashboard/hai-dashboard.html",
+    "href": "projects/hai-dashboard/hai-dashboard.html",
+    "title": "HAI Surveillance Dashboard",
+    "section": "",
+    "text": "View Dashboard View on GitHub"
+  },
+  {
+    "objectID": "projects/hai-dashboard/hai-dashboard.html#background",
+    "href": "projects/hai-dashboard/hai-dashboard.html#background",
+    "title": "HAI Surveillance Dashboard",
+    "section": "Background",
+    "text": "Background\nHospitals nationwide report healthcare-associated infection data to CMS, but the public datasets are large and hard to explore. This dashboard makes them easier to navigate for anyone comparing infection performance across states and facilities."
+  },
+  {
+    "objectID": "projects/hai-dashboard/hai-dashboard.html#goal",
+    "href": "projects/hai-dashboard/hai-dashboard.html#goal",
+    "title": "HAI Surveillance Dashboard",
+    "section": "Goal",
+    "text": "Goal\nBuild a public, interactive view of national HAI data that lets users move from a national picture to individual states and hospitals while showing statistical uncertainty rather than just point estimates."
+  },
+  {
+    "objectID": "projects/hai-dashboard/hai-dashboard.html#data-and-methods",
+    "href": "projects/hai-dashboard/hai-dashboard.html#data-and-methods",
+    "title": "HAI Surveillance Dashboard",
+    "section": "Data and Methods",
+    "text": "Data and Methods\n\nData: CMS Healthcare-Associated Infections public data\nData preparation: Cleaned and restructured the data in R\nStatistics: Poisson-based confidence intervals to account for the small event counts common at individual hospitals\nVisualization: Tableau Public, with drill-down from national to state to hospital\nSoftware: R, Tableau"
+  },
+  {
+    "objectID": "projects/hai-dashboard/hai-dashboard.html#key-features",
+    "href": "projects/hai-dashboard/hai-dashboard.html#key-features",
+    "title": "HAI Surveillance Dashboard",
+    "section": "Key Features",
+    "text": "Key Features\n\nBasline-level rates are defined with Standardized Infection Ratio\nProminent patterns appear across infection type rather than geography\nMost states, counties, and hospitals perform better than expected for CLABSI, CAUTI, and MRSA\nMany jurisdictions perform below the expected baseline for SSIs"
+  },
+  {
+    "objectID": "projects/hai-dashboard/hai-dashboard.html#skills-demonstrated",
+    "href": "projects/hai-dashboard/hai-dashboard.html#skills-demonstrated",
+    "title": "HAI Surveillance Dashboard",
+    "section": "Skills Demonstrated",
+    "text": "Skills Demonstrated\nPublic health surveillance data, data cleaning in R, confidence interval estimation, interactive dashboard design, communicating uncertainty to non-technical audiences"
+  },
+  {
+    "objectID": "projects/pricing-model/pricing-model.html",
+    "href": "projects/pricing-model/pricing-model.html",
+    "title": "Airbnb Pricing Prediction Model",
+    "section": "",
+    "text": "View on GitHub\nCourse project for STAT 1361 (Statistical Learning and Data Science), University of Pittsburgh"
+  },
+  {
+    "objectID": "projects/pricing-model/pricing-model.html#background",
+    "href": "projects/pricing-model/pricing-model.html#background",
+    "title": "Airbnb Pricing Prediction Model",
+    "section": "Background",
+    "text": "Background\nNightly listing prices are hard to predict because a small number of luxury or unusual listings pull the distribution far to the right. This project builds and compares a set of regression models under one cross-validation framework to find the most accurate way to price a listing from its characteristics."
+  },
+  {
+    "objectID": "projects/pricing-model/pricing-model.html#research-question",
+    "href": "projects/pricing-model/pricing-model.html#research-question",
+    "title": "Airbnb Pricing Prediction Model",
+    "section": "Research Question",
+    "text": "Research Question\nWhich modeling approach most accurately predicts Airbnb nightly price from listing-level features, and how much do flexible machine learning methods improve on a linear baseline?"
+  },
+  {
+    "objectID": "projects/pricing-model/pricing-model.html#data-and-methods",
+    "href": "projects/pricing-model/pricing-model.html#data-and-methods",
+    "title": "Airbnb Pricing Prediction Model",
+    "section": "Data and Methods",
+    "text": "Data and Methods\n\nData: Airbnb listings in the Minneapolis–St. Paul market, with 16 predictors and no missing values\nOutcome: Nightly price, modeled on the log scale because of heavy right skew (skewness of about 9, maximum near $5,556)\nFeature engineering: Log-transformed host listing counts, capped minimum nights at 30 to handle the long-stay spike, built a size interaction term to address collinearity among bedrooms, bathrooms, and capacity, and aligned dummy encoding across train and test sets\nModels compared: OLS, Lasso, Ridge, Elastic Net, regression tree, bagging, random forest, and gradient boosting\nValidation: 10-fold cross-validation using caret and glmnet\nSoftware: R, R Markdown, caret, glmnet, tidyverse"
+  },
+  {
+    "objectID": "projects/pricing-model/pricing-model.html#key-findings",
+    "href": "projects/pricing-model/pricing-model.html#key-findings",
+    "title": "Airbnb Pricing Prediction Model",
+    "section": "Key Findings",
+    "text": "Key Findings\n\nRandom forest performed best, with a cross-validated RMSE of 0.379 compared with 0.443 for the OLS baseline, roughly a 15% reduction in error.\nRegularized linear models (Lasso, Ridge, Elastic Net) barely improved on OLS, which suggests the gains came from capturing non-linear relationships rather than from shrinkage.\nA single regression tree (0.426) outperformed every linear model, but ensembling trees improved accuracy considerably further."
+  },
+  {
+    "objectID": "projects/pricing-model/pricing-model.html#skills-demonstrated",
+    "href": "projects/pricing-model/pricing-model.html#skills-demonstrated",
+    "title": "Airbnb Pricing Prediction Model",
+    "section": "Skills Demonstrated",
+    "text": "Skills Demonstrated\nExploratory data analysis, feature engineering, regularized regression, tree-based ensembles, cross-validated model comparison, reproducible analysis in R Markdown"
+  },
+  {
+    "objectID": "projects/mlb-ops-model/ops-model.html",
+    "href": "projects/mlb-ops-model/ops-model.html",
+    "title": "MLB OPS Prediction Model",
+    "section": "",
+    "text": "View on GitHub"
+  },
+  {
+    "objectID": "projects/mlb-ops-model/ops-model.html#background",
+    "href": "projects/mlb-ops-model/ops-model.html#background",
+    "title": "MLB OPS Prediction Model",
+    "section": "Background",
+    "text": "Background\nOPS is built from on-base and slugging rates, so predicting a season’s OPS from its own components is circular. This project treats it as a true forecasting problem: every feature comes from prior seasons, and the model is judged on seasons it never saw."
+  },
+  {
+    "objectID": "projects/mlb-ops-model/ops-model.html#research-question",
+    "href": "projects/mlb-ops-model/ops-model.html#research-question",
+    "title": "MLB OPS Prediction Model",
+    "section": "Research Question",
+    "text": "Research Question\nDo Statcast “expected” stats (xwOBA, which reflect how hard and at what angle a hitter makes contact) forecast next-season OPS better than what the hitter actually produced?"
+  },
+  {
+    "objectID": "projects/mlb-ops-model/ops-model.html#data-and-methods",
+    "href": "projects/mlb-ops-model/ops-model.html#data-and-methods",
+    "title": "MLB OPS Prediction Model",
+    "section": "Data and Methods",
+    "text": "Data and Methods\n\nData: Lahman Baseball Database (traditional stats, age, park factors), Baseball Savant (Statcast expected stats), and the Chadwick Bureau register to link player IDs, which matched 100% of qualified hitters\nDesign: A layered OLS regression built up one set of predictors at a time, with all features lagged to prior seasons only\nValidation: Tested on held-out seasons (2023–2025) against the Marcel projection system and a “repeat last year” baseline; the shortened 2020 season was excluded\nBroader exploration: Regularization, tree-based models, and SHAP interpretability on the full historical dataset\nSoftware: R, dplyr, ggplot2, glmnet, xgboost, baseballr"
+  },
+  {
+    "objectID": "projects/mlb-ops-model/ops-model.html#key-findings",
+    "href": "projects/mlb-ops-model/ops-model.html#key-findings",
+    "title": "MLB OPS Prediction Model",
+    "section": "Key Findings",
+    "text": "Key Findings\n\nPrior-year xwOBA correlated more strongly with next-season OPS (0.466) than prior-year actual OPS did (0.423).\nOn held-out seasons, the model reached an RMSE of 0.080 and R² of 0.24, outperforming Marcel (0.087 and 0.11). The “repeat last year” baseline had a negative R².\nAdding xwOBA to traditional features raised adjusted R² from 0.255 to 0.264, a small but repeatable gain.\nSingle-season forecasts have a low ceiling, so the model deliberately regresses extreme performances toward the mean and will not predict breakouts."
+  },
+  {
+    "objectID": "projects/mlb-ops-model/ops-model.html#skills-demonstrated",
+    "href": "projects/mlb-ops-model/ops-model.html#skills-demonstrated",
+    "title": "MLB OPS Prediction Model",
+    "section": "Skills Demonstrated",
+    "text": "Skills Demonstrated\nForecasting, regression modeling, feature engineering without data leakage, benchmark comparison, data integration across sources, reproducible reporting in R"
+  },
+  {
+    "objectID": "projects/ms-thesis/ms-thesis.html",
+    "href": "projects/ms-thesis/ms-thesis.html",
+    "title": "Identifying Patient-Level Risk Factors for HAI Using Clinical and Predictive Modeling",
+    "section": "",
+    "text": "Thesis advisor: Alexander Sundermann, DrPH, Assistant Professor, Department of Epidemiology"
+  },
+  {
+    "objectID": "projects/ms-thesis/ms-thesis.html#background",
+    "href": "projects/ms-thesis/ms-thesis.html#background",
+    "title": "Identifying Patient-Level Risk Factors for HAI Using Clinical and Predictive Modeling",
+    "section": "Background",
+    "text": "Background\nHealthcare-associated infections (HAIs) are a leading cause of preventable harm in hospitalized patients. By identifying factors that are associated with increased risk of contracting an HAI, infection prevention teams can better target their interventions to patients that are most at risk."
+  },
+  {
+    "objectID": "projects/ms-thesis/ms-thesis.html#research-question",
+    "href": "projects/ms-thesis/ms-thesis.html#research-question",
+    "title": "Identifying Patient-Level Risk Factors for HAI Using Clinical and Predictive Modeling",
+    "section": "Research Question",
+    "text": "Research Question\n“Which patient-level clinical factors are associated with increased odds of HAIs among hospitalized patients?”"
+  },
+  {
+    "objectID": "projects/ms-thesis/ms-thesis.html#data-and-methods",
+    "href": "projects/ms-thesis/ms-thesis.html#data-and-methods",
+    "title": "Identifying Patient-Level Risk Factors for HAI Using Clinical and Predictive Modeling",
+    "section": "Data and Methods",
+    "text": "Data and Methods\n\nStudy design: Matched case-control analysis\nSetting and data source: UPMC Presbyterian Hospital, November 2021-October 2023, EHR and genomic data\nCases and controls: A case is defined as an HAI that is a part of an EDS-HAT-confirmed transmission cluster, cases are patients in the same facility at without an infection matched on age, length of stay, and Charlson Comorbidity Index\nExposures and covariates: Antibiotic usage, ICU admission, CCI, comorbidities, surgical procedures, demographics, extrinsic factors, medications\nStatistical analysis: Elastic Net Penalized Conditional Logistic Regression, CLogitTree, CLogitForest, CLogitBoost\nSoftware: R, SAS"
+  },
+  {
+    "objectID": "projects/ms-thesis/ms-thesis.html#key-findings",
+    "href": "projects/ms-thesis/ms-thesis.html#key-findings",
+    "title": "Identifying Patient-Level Risk Factors for HAI Using Clinical and Predictive Modeling",
+    "section": "Key Findings",
+    "text": "Key Findings\nThis thesis is currently in the analysis phase and this page will be updated with relevant findings."
+  },
+  {
+    "objectID": "projects/ms-thesis/ms-thesis.html#skills-demonstrated",
+    "href": "projects/ms-thesis/ms-thesis.html#skills-demonstrated",
+    "title": "Identifying Patient-Level Risk Factors for HAI Using Clinical and Predictive Modeling",
+    "section": "Skills Demonstrated",
+    "text": "Skills Demonstrated\nMatched study design, conditional logistic regression, predictive modeling, working with large clinical datasets, reproducible analysis in R and SAS"
+  },
+  {
+    "objectID": "projects/ms-thesis/ms-thesis.html#acknowledgments",
+    "href": "projects/ms-thesis/ms-thesis.html#acknowledgments",
+    "title": "Identifying Patient-Level Risk Factors for HAI Using Clinical and Predictive Modeling",
+    "section": "Acknowledgments",
+    "text": "Acknowledgments\nThis work was conducted in collaboration with the Microbial Genomic Epidemiology Laboratory at the University of Pittsburgh."
+  },
+  {
+    "objectID": "projects/march-madness-bracket/ncaambb.html",
+    "href": "projects/march-madness-bracket/ncaambb.html",
+    "title": "NCAA Men’s Basketball Bracket Prediction",
+    "section": "",
+    "text": "View on GitHub"
+  },
+  {
+    "objectID": "projects/march-madness-bracket/ncaambb.html#background",
+    "href": "projects/march-madness-bracket/ncaambb.html#background",
+    "title": "NCAA Men’s Basketball Bracket Prediction",
+    "section": "Background",
+    "text": "Background\nFilling out a bracket means making dozens of linked predictions, and one early upset can change every game after it. Rather than picking each game by gut feel, this project treats the tournament as a probabilistic system and simulates it many times."
+  },
+  {
+    "objectID": "projects/march-madness-bracket/ncaambb.html#research-question",
+    "href": "projects/march-madness-bracket/ncaambb.html#research-question",
+    "title": "NCAA Men’s Basketball Bracket Prediction",
+    "section": "Research Question",
+    "text": "Research Question\nCan a simple model based on team efficiency ratings produce well-calibrated advancement odds for every team across the full 64-team bracket?"
+  },
+  {
+    "objectID": "projects/march-madness-bracket/ncaambb.html#data-and-methods",
+    "href": "projects/march-madness-bracket/ncaambb.html#data-and-methods",
+    "title": "NCAA Men’s Basketball Bracket Prediction",
+    "section": "Data and Methods",
+    "text": "Data and Methods\n\nTeam strength: Adjusted efficiency margin (AdjEM = adjusted offense − adjusted defense) for all 64 teams\nWin probability: A logistic function of the efficiency-margin gap between two teams, with a scaling parameter of 10 consistent with published KenPom-based models\nSimulation: 100,000 Monte Carlo simulations of the full bracket, advancing winners round by round from the Round of 64 to the title\nOutput: Game-by-game win probabilities and each team’s odds of reaching every round\nSoftware: R, R Markdown, tidyverse, knitr, kableExtra"
+  },
+  {
+    "objectID": "projects/march-madness-bracket/ncaambb.html#key-findings",
+    "href": "projects/march-madness-bracket/ncaambb.html#key-findings",
+    "title": "NCAA Men’s Basketball Bracket Prediction",
+    "section": "Key Findings",
+    "text": "Key Findings\nThe bracket built from this model finished in the 99th percentile nationally in ESPN Tournament Challenge\nThe model is rating-driven and does not account for injuries, matchup-specific dynamics, or in-tournament news, and the scaling parameter is the main lever for calibration."
+  },
+  {
+    "objectID": "projects/march-madness-bracket/ncaambb.html#skills-demonstrated",
+    "href": "projects/march-madness-bracket/ncaambb.html#skills-demonstrated",
+    "title": "NCAA Men’s Basketball Bracket Prediction",
+    "section": "Skills Demonstrated",
+    "text": "Skills Demonstrated\nProbability modeling, Monte Carlo simulation, logistic modeling, sports analytics, reproducible reporting in R Markdown"
+  },
+  {
+    "objectID": "projects/measles-outbreak/measles-outbreak.html",
+    "href": "projects/measles-outbreak/measles-outbreak.html",
+    "title": "Pennsylvania Measles Outbreak Analysis",
+    "section": "",
+    "text": "View Preprint View on GitHub"
+  },
+  {
+    "objectID": "projects/measles-outbreak/measles-outbreak.html#background",
+    "href": "projects/measles-outbreak/measles-outbreak.html#background",
+    "title": "Pennsylvania Measles Outbreak Analysis",
+    "section": "Background",
+    "text": "Background\nPennsylvania’s 2026 measles outbreak began largely in Lancaster County, home to a large Plain (Amish and Mennonite) community. As the outbreak has spread, a second geographic cluster has appeared in the central part of the state.\nA common intuition is that lower-density, more rural areas should see less disease spread than urban areas. This project tests that intuition directly against an alternative hypothesis: that vaccination rate, and specifically the social clustering of under-vaccination within insular communities, better explains measles transmission regardless of population density."
+  },
+  {
+    "objectID": "projects/measles-outbreak/measles-outbreak.html#research-question",
+    "href": "projects/measles-outbreak/measles-outbreak.html#research-question",
+    "title": "Pennsylvania Measles Outbreak Analysis",
+    "section": "Research Question",
+    "text": "Research Question\nAre vaccination rate and population density associated with measles spread across Pennsylvania in 2026, and does vaccination rate explain transmission better than density?"
+  },
+  {
+    "objectID": "projects/measles-outbreak/measles-outbreak.html#data-and-methods",
+    "href": "projects/measles-outbreak/measles-outbreak.html#data-and-methods",
+    "title": "Pennsylvania Measles Outbreak Analysis",
+    "section": "Data and Methods",
+    "text": "Data and Methods\n\nOutcome: Measles case counts per county\nPredictors: Vaccination rate (Kindergarten MMR coverage, PADOH) and population density\nAnalytic approach: Negative binomial regression, Moran’s I\nSoftware: R"
+  },
+  {
+    "objectID": "projects/measles-outbreak/measles-outbreak.html#key-findings",
+    "href": "projects/measles-outbreak/measles-outbreak.html#key-findings",
+    "title": "Pennsylvania Measles Outbreak Analysis",
+    "section": "Key Findings",
+    "text": "Key Findings\nThis study has found that vaccination rate is a stable negative predictor of case counts throughout the study period. Population density shows no meaningful raw correlation with case counts but becomes significantly negative once vaccination rate is held constant. Moran’s I currently demonstrates two significant geographic clusters, centered around Lancaster and Mifflin Counties, both areas with significant under-vaccination."
+  },
+  {
+    "objectID": "projects/measles-outbreak/measles-outbreak.html#publication-status",
+    "href": "projects/measles-outbreak/measles-outbreak.html#publication-status",
+    "title": "Pennsylvania Measles Outbreak Analysis",
+    "section": "Publication Status",
+    "text": "Publication Status\nI am coauthoring a manuscript on this work with Dr. Stephen Strotmeyer, an epidemiologist at the Allegheny County Health Department."
+  },
+  {
+    "objectID": "projects/measles-outbreak/measles-outbreak.html#skills-demonstrated",
+    "href": "projects/measles-outbreak/measles-outbreak.html#skills-demonstrated",
+    "title": "Pennsylvania Measles Outbreak Analysis",
+    "section": "Skills Demonstrated",
+    "text": "Skills Demonstrated\nOutbreak data analysis, vaccination coverage modeling, spatial epidemiology, reproducible analysis in R, preprint publication"
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Identifying Patient-Level Risk Factors for HAI Using Clinical and Predictive Modeling\n\n\n\nR\n\nSAS\n\nEpidemiology\n\nBiostatistics\n\nModeling\n\nMachine Learning\n\nInfection Prevention\n\n\n\nMy in-progress master’s thesis performing a matched case-control analysis to determine which factors are associated with increased HAI risk.\n\n\n\n\n\n\n\n\n\n\n\n\nPennsylvania Measles Outbreak Analysis\n\n\n\nR\n\nEpidemiology\n\nBiostatistics\n\nModeling\n\n\n\nLongitudinal study evaluating vaccination rate and population density as predictors measles spread in the 2026 Pennsylvania Measles outbreak.\n\n\n\n\n\n\n\n\n\n\n\n\nCare Management Prioritization Model\n\n\n\nR\n\nBiostatistics\n\nPredictive Modeling\n\nPopulation Health\n\n\n\nHurdle model built during a Highmark Health internship to prioritize members for an advanced illness care management program.\n\n\n\n\n\n\n\n\n\n\n\n\nHAI Surveillance Dashboard\n\n\n\nR\n\nTableau\n\nSurveillance\n\nInfection Prevention\n\nData Visualization\n\n\n\nInteractive Tableau dashboard of CMS Healthcare-Associated Infections data, with drill-down from national to state and hospital level.\n\n\n\n\n\n\n\n\n\n\n\n\nAirbnb Pricing Prediction Model\n\n\n\nR\n\nModeling\n\nMachine Learning\n\n\n\nA machine learning pipeline that predicts Airbnb listing prices comparing six regression approaches.\n\n\n\n\n\n\n\n\n\n\n\n\nNCAA Men’s Basketball Bracket Prediction\n\n\n\nR\n\nSimulation\n\nSports Analytics\n\nProbability\n\nGame Theory\n\n\n\nMonte Carlo simulation of the 2026 NCAA tournament using team efficiency ratings and logistic win probabilities. The bracket finished in the 99th percentile nationally.\n\n\n\n\n\n\n\n\n\n\n\n\nMLB OPS Prediction Model\n\n\n\nR\n\nRegression\n\nForecasting\n\nSports Analytics\n\n\n\nForecasting model testing whether Statcast expected stats predict a hitter’s future performance better than his actual results.\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site\n\n1 + 1\n\n[1] 2"
+  }
+]

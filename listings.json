@@ -1,0 +1,14 @@
+[
+  {
+    "listing": "/projects.html",
+    "items": [
+      "/projects/ms-thesis/ms-thesis.html",
+      "/projects/measles-outbreak/measles-outbreak.html",
+      "/projects/highmark/highmark.html",
+      "/projects/hai-dashboard/hai-dashboard.html",
+      "/projects/pricing-model/pricing-model.html",
+      "/projects/march-madness-bracket/ncaambb.html",
+      "/projects/mlb-ops-model/ops-model.html"
+    ]
+  }
+]
